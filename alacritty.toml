@@ -1,0 +1,20 @@
+import = ["~/.config/alacritty/themes/gruvbox-light.toml"]
+
+[font]
+size = 24.0
+
+[font.normal]
+family = "MartianMono Nerd Font"
+style = "Regular"
+
+[font.bold]
+family = "MartianMono Nerd Font"
+style = "Bold"
+
+[font.italic]
+family = "MartianMono Nerd Font"
+style = "Italic"
+
+[font.bold_italic]
+family = "MartianMono Nerd Font"
+style = "Bold Italic"
